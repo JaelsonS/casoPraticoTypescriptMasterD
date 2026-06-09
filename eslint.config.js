@@ -18,5 +18,9 @@ export default defineConfig([
     languageOptions: {
       globals: globals.browser,
     },
+    rules: {
+      // HOC e Context API exportam mais do que componentes — padrão usado no caso prático
+      'react-refresh/only-export-components': 'off',
+    },
   },
 ])

@@ -1,4 +1,4 @@
-# Caso Prático CPT0040 — Gestão de Projetos
+# Caso Prático MasterD — Gestão de Projetos
 
 Aplicação desenvolvida para o módulo de TypeScript com React da MasterD.
 
@@ -16,7 +16,7 @@ npm run dev
 
 Outros comandos: `npm test` (testes), `npm run build` (compilar).
 
-## O que foi implementado (enunciado)
+## O que foi implementado
 
 | Requisito | Onde está |
 |---|---|
