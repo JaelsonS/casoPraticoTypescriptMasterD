@@ -1,0 +1,74 @@
+.painel {
+  &__cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+
+    h1 {
+      margin: 0 0 0.25rem;
+      font-size: 1.75rem;
+      color: #0f172a;
+    }
+  }
+
+  &__subtitulo {
+    margin: 0;
+    color: #64748b;
+    font-size: 0.95rem;
+  }
+
+  &__formulario {
+    margin-bottom: 2rem;
+    max-width: 600px;
+  }
+
+  &__grelha {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.25rem;
+  }
+
+  &__vazio {
+    text-align: center;
+    padding: 4rem 2rem;
+    color: #94a3b8;
+
+    p {
+      margin: 0.25rem 0;
+    }
+  }
+
+  &__carregamento,
+  &__erro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 2rem;
+    gap: 1rem;
+    color: #64748b;
+  }
+
+  &__erro p {
+    color: #dc2626;
+    margin: 0;
+  }
+}
+
+.indicador-carregamento {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #e2e8f0;
+  border-top-color: #3b82f6;
+  border-radius: 50%;
+  animation: girar 0.8s linear infinite;
+}
+
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}

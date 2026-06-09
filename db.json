@@ -1,0 +1,53 @@
+{
+  "projetos": [
+    {
+      "id": "1",
+      "nome": "Website da Empresa",
+      "descricao": "Renovação do site institucional com páginas responsivas e formulário de contacto.",
+      "tarefas": [
+        {
+          "id": "t1",
+          "titulo": "Definir estrutura das páginas",
+          "descricao": "Listar secções e conteúdos de cada página",
+          "dataConclusao": "2026-06-15",
+          "estado": "concluida"
+        },
+        {
+          "id": "t2",
+          "titulo": "Desenvolver página inicial",
+          "descricao": "Implementar layout e componentes principais",
+          "dataConclusao": "2026-06-30",
+          "estado": "em_progresso"
+        },
+        {
+          "id": "t3",
+          "titulo": "Revisão de conteúdos",
+          "descricao": "Validar textos com a equipa de marketing",
+          "dataConclusao": "2026-07-10",
+          "estado": "pendente"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "nome": "Migração de Dados",
+      "descricao": "Transferência da base de dados antiga para o novo sistema interno.",
+      "tarefas": [
+        {
+          "id": "t4",
+          "titulo": "Mapear tabelas existentes",
+          "descricao": "Documentar campos e relações da BD antiga",
+          "dataConclusao": "2026-06-20",
+          "estado": "concluida"
+        },
+        {
+          "id": "t5",
+          "titulo": "Executar scripts de importação",
+          "descricao": "Correr migração em ambiente de testes",
+          "dataConclusao": "2026-07-05",
+          "estado": "pendente"
+        }
+      ]
+    }
+  ]
+}

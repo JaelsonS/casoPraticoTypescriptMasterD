@@ -1,0 +1,35 @@
+.barra-progresso {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+
+  &__rotulo {
+    font-size: 0.85rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  &__trilho {
+    flex: 1;
+    height: 8px;
+    background: #e2e8f0;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  &__preenchimento {
+    height: 100%;
+    background: linear-gradient(90deg, #3b82f6, #6366f1);
+    border-radius: 4px;
+    transition: width 0.4s ease;
+  }
+
+  &__valor {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #334155;
+    min-width: 2.5rem;
+    text-align: right;
+  }
+}

@@ -1,0 +1,109 @@
+.detalhe-projeto {
+  &__navegacao {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: #94a3b8;
+    margin-bottom: 1.5rem;
+
+    a {
+      color: #3b82f6;
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  &__cabecalho {
+    margin-bottom: 2rem;
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.75rem;
+      color: #0f172a;
+    }
+  }
+
+  &__descricao {
+    margin: 0;
+    color: #64748b;
+    font-size: 1rem;
+    line-height: 1.6;
+    max-width: 700px;
+  }
+
+  &__estatisticas {
+    background: #fff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 2rem;
+  }
+
+  &__resumo {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-top: 1.25rem;
+
+    @media (max-width: 600px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  &__nao-encontrado {
+    text-align: center;
+    padding: 4rem 2rem;
+
+    h2 {
+      margin-bottom: 1rem;
+      color: #64748b;
+    }
+  }
+}
+
+.cartao-estatistica {
+  text-align: center;
+  padding: 1rem;
+  border-radius: 10px;
+  background: #f8fafc;
+
+  &__valor {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1e293b;
+  }
+
+  &__rotulo {
+    font-size: 0.8rem;
+    color: #64748b;
+  }
+
+  &--concluidas {
+    background: #f0fdf4;
+
+    .cartao-estatistica__valor {
+      color: #15803d;
+    }
+  }
+
+  &--progresso {
+    background: #eff6ff;
+
+    .cartao-estatistica__valor {
+      color: #1d4ed8;
+    }
+  }
+
+  &--pendentes {
+    background: #f8fafc;
+
+    .cartao-estatistica__valor {
+      color: #64748b;
+    }
+  }
+}
