@@ -67,3 +67,7 @@ A validação fica em funções puras (`validators.ts`) e o hook `useValidacaoFo
 | DELETE | /projetos/:id | excluir |
 
 Os dados iniciais estão em `db.json`.
+
+## Autor
+
+Jaelson Santos — Caso Prático, MasterD, 2026.
