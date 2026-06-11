@@ -1,8 +1,8 @@
 # Caso Prático MasterD — Gestão de Projetos
 
-Aplicação desenvolvida para o módulo de TypeScript com React da MasterD.
+Aplicação desenvolvida para o módulo de TypeScript do curso de Full-Stack da MasterD.
 
-Empresa do enunciado: **TechSolutions**. A app permite gerir projetos e respetivas tarefas, com dados guardados numa API REST simulada (json-server).
+Empresa: **TechSolutions**. O projeto permite gerir tarefas, com dados guardados numa API REST simulada (json-server).
 
 ## Como executar
 

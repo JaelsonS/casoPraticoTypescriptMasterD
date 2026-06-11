@@ -1,53 +1,136 @@
 {
   "projetos": [
     {
-      "id": "1",
-      "nome": "Website da Empresa",
-      "descricao": "Renovação do site institucional com páginas responsivas e formulário de contacto.",
+      "id": "proj-001-portal-clientes",
+      "nome": "Portal de Clientes",
+      "descricao": "Desenvolvimento de um portal web para os clientes da TechSolutions consultarem faturas, abrirem tickets de suporte e acompanharem os seus contratos.",
       "tarefas": [
         {
-          "id": "t1",
-          "titulo": "Definir estrutura das páginas",
-          "descricao": "Listar secções e conteúdos de cada página",
-          "dataConclusao": "2026-06-15",
+          "id": "tarefa-001",
+          "titulo": "Definir requisitos com a equipa comercial",
+          "descricao": "Reuniões com stakeholders para recolher necessidades e priorizar funcionalidades do MVP.",
+          "dataConclusao": "2026-05-20",
           "estado": "concluida"
         },
         {
-          "id": "t2",
-          "titulo": "Desenvolver página inicial",
-          "descricao": "Implementar layout e componentes principais",
-          "dataConclusao": "2026-06-30",
+          "id": "tarefa-002",
+          "titulo": "Criar protótipo no Figma",
+          "descricao": "Desenhar wireframes e mockups das páginas principais: login, dashboard e área de faturação.",
+          "dataConclusao": "2026-06-05",
+          "estado": "concluida"
+        },
+        {
+          "id": "tarefa-003",
+          "titulo": "Implementar autenticação de utilizadores",
+          "descricao": "Login com email e palavra-passe, recuperação de conta e sessões seguras com JWT.",
+          "dataConclusao": "2026-06-25",
           "estado": "em_progresso"
         },
         {
-          "id": "t3",
-          "titulo": "Revisão de conteúdos",
-          "descricao": "Validar textos com a equipa de marketing",
+          "id": "tarefa-004",
+          "titulo": "Integrar API de faturação",
+          "descricao": "Ligar o portal ao sistema interno de faturação para listar e descarregar PDFs.",
           "dataConclusao": "2026-07-10",
           "estado": "pendente"
         }
       ]
     },
     {
-      "id": "2",
-      "nome": "Migração de Dados",
-      "descricao": "Transferência da base de dados antiga para o novo sistema interno.",
+      "id": "proj-002-app-inventario",
+      "nome": "App de Inventário",
+      "descricao": "Aplicação móvel para a equipa de armazém registar entradas, saídas e stock em tempo real nos armazéns da TechSolutions.",
       "tarefas": [
         {
-          "id": "t4",
-          "titulo": "Mapear tabelas existentes",
-          "descricao": "Documentar campos e relações da BD antiga",
-          "dataConclusao": "2026-06-20",
+          "id": "tarefa-005",
+          "titulo": "Configurar ambiente React Native",
+          "descricao": "Instalar dependências, configurar emuladores Android e iOS e estrutura base do projeto.",
+          "dataConclusao": "2026-05-15",
           "estado": "concluida"
         },
         {
-          "id": "t5",
-          "titulo": "Executar scripts de importação",
-          "descricao": "Correr migração em ambiente de testes",
-          "dataConclusao": "2026-07-05",
+          "id": "tarefa-006",
+          "titulo": "Leitor de códigos de barras",
+          "descricao": "Implementar leitura de códigos de barras pela câmara do telemóvel para identificar produtos.",
+          "dataConclusao": "2026-06-18",
+          "estado": "em_progresso"
+        },
+        {
+          "id": "tarefa-007",
+          "titulo": "Sincronização offline",
+          "descricao": "Permitir registos sem internet e sincronizar automaticamente quando houver ligação.",
+          "dataConclusao": "2026-07-20",
           "estado": "pendente"
         }
       ]
+    },
+    {
+      "id": "proj-003-migracao-cloud",
+      "nome": "Migração para Cloud",
+      "descricao": "Migrar os servidores on-premise da TechSolutions para infraestrutura cloud, melhorando escalabilidade e reduzindo custos de manutenção.",
+      "tarefas": [
+        {
+          "id": "tarefa-008",
+          "titulo": "Auditoria dos servidores atuais",
+          "descricao": "Inventariar máquinas, serviços em execução, volumes de dados e dependências entre sistemas.",
+          "dataConclusao": "2026-04-30",
+          "estado": "concluida"
+        },
+        {
+          "id": "tarefa-009",
+          "titulo": "Escolher fornecedor cloud",
+          "descricao": "Comparar AWS, Azure e GCP em custo, suporte e compatibilidade com os sistemas existentes.",
+          "dataConclusao": "2026-05-25",
+          "estado": "concluida"
+        },
+        {
+          "id": "tarefa-010",
+          "titulo": "Migrar base de dados principal",
+          "descricao": "Exportar PostgreSQL, configurar réplicas na cloud e validar integridade dos dados.",
+          "dataConclusao": "2026-06-30",
+          "estado": "em_progresso"
+        },
+        {
+          "id": "tarefa-011",
+          "titulo": "Testes de carga pós-migração",
+          "descricao": "Simular tráfego real para garantir que a performance cumpre os SLAs acordados.",
+          "dataConclusao": "2026-08-15",
+          "estado": "pendente"
+        },
+        {
+          "id": "tarefa-012",
+          "titulo": "Formação da equipa de operações",
+          "descricao": "Sessões práticas sobre monitorização, backups e procedimentos de incidentes na nova infraestrutura.",
+          "dataConclusao": "2026-09-01",
+          "estado": "pendente"
+        }
+      ]
+    },
+    {
+      "id": "proj-004-site-institucional",
+      "nome": "Novo Site Institucional",
+      "descricao": "Redesign completo do site público da TechSolutions com foco em SEO, acessibilidade e apresentação dos serviços de consultoria tecnológica.",
+      "tarefas": [
+        {
+          "id": "tarefa-013",
+          "titulo": "Escrever conteúdos das páginas",
+          "descricao": "Textos para Home, Sobre Nós, Serviços e Contactos, alinhados com a identidade da marca.",
+          "dataConclusao": "2026-06-10",
+          "estado": "concluida"
+        },
+        {
+          "id": "tarefa-014",
+          "titulo": "Implementar layout responsivo",
+          "descricao": "Garantir boa experiência em telemóvel, tablet e desktop com breakpoints testados.",
+          "dataConclusao": "2026-06-28",
+          "estado": "pendente"
+        }
+      ]
+    },
+    {
+      "id": "24Y0_JhktAI",
+      "nome": "SaaSude",
+      "descricao": "Projeto SaaS",
+      "tarefas": []
     }
   ]
 }
